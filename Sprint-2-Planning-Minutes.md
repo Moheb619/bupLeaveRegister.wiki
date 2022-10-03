@@ -12,7 +12,7 @@
 * Decide on sprint backlog
 * Assigning roles to teammates
 
-**Actions**
+
 <html><body>
 <!--StartFragment--><p><strong>Actions</strong></p>
 <hr>
