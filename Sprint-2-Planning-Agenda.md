@@ -4,12 +4,12 @@
 **Information Updates/Remainders**
 
 The next 1-2 weeks, we are going to work on a the second part of the project.
-Everyone should be able to use git, GitHub wiki, Trello and Slack.
+Everyone should be able to use git, GitHub wiki, Trello, Slack, Laravel, Database Management System.
 
 **Decisions Needed**
 
-* Decision about assigning roles among teammates.
-* Decision about sprint-2 backlog
+* Decisions about which functionalities from the product backlog are to be built in the Sprint-2.
+* Decisions about assigning necessary roles for sprint-2 (scrum master and product owner).
 * Decision about who will take which features for sprint-2
 
 **General Items**
