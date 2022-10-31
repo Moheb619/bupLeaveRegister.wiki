@@ -17,9 +17,13 @@
 <!--StartFragment--><p><strong>Actions</strong></p>
 <hr>
 <ol>
-<li>Create Trello Board</li>
-<li>Document project details in GitHub wiki pages</li>
-<li>Finding proper documentation tools</li>
+<li>Create ER Diagram</li>
+<li>Create Relational Model</li>
+<li>User</li>
+<li>DecidedBy</li>
+<li>Leave</li>
+<li>Department</li>
+<li>Designation</li>
 </ol>
 
 
@@ -27,9 +31,13 @@
 
 Action | Allocated team member(s) | Deadline
 -- | -- | --
-Action-1 | TR| 02/10/2022
-Action-2 | TS | 02/10/2022
-Action-3 | TR,TS, FBS, SHM | 02/10/2022
+Action-1 | TR,TS, FBS, SHM | 29/10/2022
+Action-2 | TR,TS, FBS, SHM | 29/10/2022
+Action-3 | SHM | 29/10/2022
+Action-4 | TS | 29/10/2022
+Action-5 | SHM | 29/10/2022
+Action-6 | FBS | 29/10/2022
+Action-7 | TR | 29/10/2022
 
 <!--EndFragment-->
 </body>
